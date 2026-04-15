@@ -17,14 +17,14 @@ Run `brew bundle` in the same folder as your *Brewfile* is in.
 #### Apps
 
 1. Development
-    * [VSCode](https://code.visualstudio.com/)
-    * [Windsurf](https://windsurf.com/)
+    * [Zed](https://zed.dev)
     * [Docker](https://www.docker.com/)
     * [GitUp](https://gitup.co/)
     * [PGAdmin](https://www.pgadmin.org/)
     * [Warp](https://www.warp.dev/)
     * [Postman](https://www.postman.com/)
     * [Stripe CLI](https://stripe.com/docs/stripe-cli)
+    * [Gemini CLI](https://geminicli.com)
 
 2. Browsers
     * [Brave](https://brave.com/)
@@ -48,15 +48,13 @@ Run `brew bundle` in the same folder as your *Brewfile* is in.
     * [VLC](https://www.videolan.org/vlc/)
     * [Steam](https://store.steampowered.com/)
 
-6. Fonts
-    * [Victor Mono](https://fonts.google.com/specimen/Victor+Mono)
-
-7. Misc
+6. Misc
     * [Rocket](https://matthewpalmer.net/rocket/)
     * [Anydesk](https://anydesk.com/)
     * [1Password](https://1password.com/)
     * [Adobe Acrobat Reader](https://get.adobe.com/reader/)
     * [Bear](https://bear.app/)
+    * [Transmission](https://transmissionbt.com)
 
 #### Errors
 
