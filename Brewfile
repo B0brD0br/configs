@@ -1,32 +1,41 @@
 #taps
 tap "homebrew/bundle"
-tap "homebrew/cask-fonts"
 tap "homebrew/services"
-tap "homebrew/cask-versions"
 #casks
+## Dev Tools
 cask "zed"
-cask "vlc"
+cask "docker-desktop"
+cask "gitup-app"
+cask "pgadmin4"
+cask "warp"
+cask "postman"
+brew "stripe/stripe-cli/stripe"
+brew "gemini-cli"
+## Browsers
 cask "brave-browser"
+cask "firefox@developer-edition"
+cask "microsoft-edge"
+## Utils
+cask "kap"
+cask "daisydisk"
+cask "coconutbattery"
+cask "bettertouchtool"
+mas "bettersnaptool", id: 417375580
+cask "aldente"
+## Social
 cask "slack"
 cask "whatsapp"
-cask "aldente"
+cask "telegram"
+## Media
+cask "steam"
+cask "vlc"
+## Misc
 cask "rocket"
 cask "anydesk"
-cask "bettertouchtool"
-cask "coconutbattery"
-cask "daisydisk"
 cask "1password"
-cask "steam"
-cask "telegram"
 cask "transmission"
-cask "postman"
-cask "firefox@developer-edition"
 cask "adobe-acrobat-reader"
-cask "kap"
-cask "docker-desktop"
-cask "warp"
-cask "pgadmin4"
-cask "gitup-app"
+mas "bear", id: 1091189122
 #brews
 brew "mas"
 brew "cask"
@@ -35,13 +44,9 @@ brew "git"
 brew "node"
 brew "nvm"
 brew "pnpm"
+brew "npm"
 brew "trash"
 brew "yarn"
 brew "bun"
 brew "z"
 brew "zsh"
-brew "stripe/stripe-cli/stripe"
-brew "gemini-cli"
-#mas
-mas "bear", id: 1091189122
-mas "bettersnaptool", id: 417375580
