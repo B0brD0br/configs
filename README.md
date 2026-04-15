@@ -18,14 +18,19 @@ Run `brew bundle` in the same folder as your *Brewfile* is in.
 
 1. Development
 
-    * VSCode
-    * Firefox / Brave
+    * Zed
+    * Firefox / Brave / Safary
     * Postman
     * Font Victor Mono
     * Warp
     * PGAdmin
     * Docker
     * GitUp
+    * Gemini CLI
+    * Stripe
+    * npm
+    * bun
+    * pnpm
 
 2. Utils
     * BetterTouchTools
@@ -38,6 +43,8 @@ Run `brew bundle` in the same folder as your *Brewfile* is in.
     * 1Password
     * DaisyDisk
     * Rocket
+    * Transmission
+    * Adobe Acrobat Reader
 
 3. Social
 
@@ -47,7 +54,6 @@ Run `brew bundle` in the same folder as your *Brewfile* is in.
 
 4. Media
 
-    * Spotify
     * VLC
     * Steam
 
